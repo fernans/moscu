@@ -1,0 +1,23 @@
+# Large multimedia moved to GitHub Releases (>100 MB)
+coche/panorama.ogg
+coche/material/panorama_movie.ogg
+coche/Resources/Movies/panorama_movie.ogg
+coche/material/test_moscu_videos.rar
+
+# Shiva generated export output (rebuild from coche/Resources and coche/Scenes)
+coche/Build/DefaultExportProfile/
+coche/Cache/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+*.tmp
+*.log
+*~
+~$*
+
+# Reference copies of other projects (never publish)
+Copia de */
+Backup_old/

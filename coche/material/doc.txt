@@ -1,0 +1,25 @@
+resolucion panorama
+4096 x 512 pixels (360º)
+
+area visible (pantalla)
+8,21m (142'6º) x 2,32m
+1622'47 x 512 pixels
+39,61% x 100% (uv scale: 2,5245459 x 1)
+
+estirar a fullhd
+1920x1080
+(o estirar solo ancho, franjas negras arriba)
+(o no estirar nada)
+
+
+
+
+techo
+1024x1024 (circulo inscrito)
+esirando a full hd
+1080x1080 (franjas negras laterales)
+
+
+angle = 0..360
+uoffset = 0.303
+uscale = 0.394
